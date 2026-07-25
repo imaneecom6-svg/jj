@@ -1,0 +1,1621 @@
+index.html<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Baobab Digital — Transformation Digitale pour l'Afrique</title>
+<meta name="description" content="Baobab Digital aide les entreprises africaines à développer leur activité grâce aux sites web professionnels, solutions d'intelligence artificielle, automatisations et outils numériques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{'baobab-green':'#0B6B3A','baobab-gold':'#D4AF37','baobab-bg':'#FAFAFA','baobab-section':'#F5F5F5','baobab-text':'#111111'},fontFamily:{'inter':['Inter','sans-serif'],'playfair':['Playfair Display','serif']}}}}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:#FAFAFA;color:#111111;overflow-x:hidden}
+::selection{background:#0B6B3A;color:white}
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:#FAFAFA}
+::-webkit-scrollbar-thumb{background:#0B6B3A;border-radius:3px}
+.reveal{opacity:0;transform:translateY(40px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal.active{opacity:1;transform:translateY(0)}
+.reveal-left{opacity:0;transform:translateX(-40px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal-left.active{opacity:1;transform:translateX(0)}
+.reveal-right{opacity:0;transform:translateX(40px);transition:all 0.8s cubic-bezier(0.16,1,0.3,1)}
+.reveal-right.active{opacity:1;transform:translateX(0)}
+.hero-gradient{background:linear-gradient(135deg,#0B6B3A 0%,#0a5a2e 50%,#074d27 100%)}
+.gold-gradient{background:linear-gradient(135deg,#D4AF37 0%,#c9a230 100%)}
+.card-hover{transition:all 0.4s cubic-bezier(0.16,1,0.3,1)}
+.card-hover:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(11,107,58,0.15)}
+.btn-primary{background:#0B6B3A;color:white;padding:14px 32px;border-radius:12px;font-weight:600;transition:all 0.3s;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font-size:15px}
+.btn-primary:hover{background:#0a5a2e;transform:translateY(-2px);box-shadow:0 8px 24px rgba(11,107,58,0.3)}
+.btn-gold{background:transparent;color:#D4AF37;padding:14px 32px;border-radius:12px;font-weight:600;transition:all 0.3s;display:inline-flex;align-items:center;gap:8px;border:2px solid #D4AF37;cursor:pointer;font-size:15px}
+.btn-gold:hover{background:#D4AF37;color:white;transform:translateY(-2px)}
+.section-pad{padding:100px 0}
+@media(max-width:768px){.section-pad{padding:60px 0}}
+.badge{display:inline-flex;padding:6px 16px;border-radius:100px;font-size:12px;font-weight:600;letter-spacing:0.05em}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.4s ease}
+.faq-answer.open{max-height:500px;padding-top:16px}
+.stat-number{font-size:48px;font-weight:700;color:#0B6B3A;line-height:1}
+.demo-nav{position:sticky;top:0;z-index:100;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.demo-back-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:10px;font-weight:600;font-size:14px;cursor:pointer;transition:all 0.3s;border:none}
+.demo-back-btn:hover{transform:translateX(-4px)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+@keyframes pulse-soft{0%,100%{opacity:0.6}50%{opacity:1}}
+.float-element{animation:float 6s ease-in-out infinite}
+.pulse-soft{animation:pulse-soft 3s ease-in-out infinite}
+@keyframes slideIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.slide-in{animation:slideIn 0.6s cubic-bezier(0.16,1,0.3,1) forwards}
+</style>
+</head>
+<body>
+
+<!-- ========== MAIN SITE ========== -->
+<div id="main-site">
+
+<!-- NAVIGATION -->
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100" id="main-nav">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+<a href="#" class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-baobab-green flex items-center justify-center">
+<span class="iconify text-white text-xl" data-icon="mdi:tree"></span>
+</div>
+<span class="font-playfair font-bold text-xl text-baobab-text">Baobab<span class="text-baobab-green"> Digital</span></span>
+</a>
+<div class="hidden md:flex items-center gap-8">
+<a href="#services" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors">Services</a>
+<a href="#why-us" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors">Avantages</a>
+<a href="#demos" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors">Démonstrations</a>
+<a href="#quote" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors">Devis</a>
+<button class="btn-primary text-sm" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">Obtenir un devis</button>
+</div>
+<button class="md:hidden p-2 rounded-lg hover:bg-gray-100 transition" onclick="toggleMobileMenu()" id="menu-toggle">
+<span class="iconify text-2xl text-baobab-text" data-icon="mdi:menu"></span>
+</button>
+</div>
+<!-- Mobile Menu -->
+<div class="md:hidden hidden bg-white border-t border-gray-100 px-6 py-4 flex flex-col gap-4" id="mobile-menu">
+<a href="#services" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors py-2" onclick="toggleMobileMenu()">Services</a>
+<a href="#why-us" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors py-2" onclick="toggleMobileMenu()">Avantages</a>
+<a href="#demos" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors py-2" onclick="toggleMobileMenu()">Démonstrations</a>
+<a href="#quote" class="text-sm font-medium text-gray-600 hover:text-baobab-green transition-colors py-2" onclick="toggleMobileMenu()">Devis</a>
+<button class="btn-primary text-sm w-full justify-center" onclick="toggleMobileMenu();document.getElementById('quote').scrollIntoView({behavior:'smooth'})">Obtenir un devis</button>
+</div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="relative min-h-screen flex items-center overflow-hidden pt-16">
+<div class="absolute inset-0 bg-gradient-to-br from-baobab-bg via-white to-green-50/30"></div>
+<div class="absolute top-20 right-0 w-96 h-96 bg-baobab-green/5 rounded-full blur-3xl float-element"></div>
+<div class="absolute bottom-20 left-0 w-80 h-80 bg-baobab-gold/5 rounded-full blur-3xl float-element" style="animation-delay:2s"></div>
+<div class="absolute top-40 left-20 w-4 h-4 bg-baobab-gold/40 rounded-full pulse-soft"></div>
+<div class="absolute top-60 right-40 w-3 h-3 bg-baobab-green/30 rounded-full pulse-soft" style="animation-delay:1s"></div>
+
+<div class="max-w-7xl mx-auto px-6 w-full relative z-10">
+<div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+<div class="reveal-left">
+<div class="badge bg-baobab-green/10 text-baobab-green mb-6">
+<span class="iconify mr-1" data-icon="mdi:lightning-bolt"></span> Agence Digitale Africaine
+</div>
+<h1 class="font-playfair text-4xl md:text-5xl lg:text-6xl font-bold text-baobab-text leading-tight mb-6">
+Transformez votre entreprise <br>
+<span class="text-baobab-green">avec le digital</span>
+</h1>
+<p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-8 max-w-xl">
+Baobab Digital accompagne les PME africaines vers la transformation digitale. Sites web professionnels, intelligence artificielle, automatisation — tout ce qu'il faut pour <strong class="text-baobab-text">proposerer dans le numérique</strong>.
+</p>
+<div class="flex flex-wrap gap-4 mb-10">
+<button class="btn-primary" onclick="document.getElementById('quote').scrollIntoView({behavior:'smooth'})">
+<span class="iconify" data-icon="mdi:send"></span> Obtenir un devis
+</button>
+<button class="btn-gold" onclick="document.getElementById('demos').scrollIntoView({behavior:'smooth'})">
+<span class="iconify" data-icon="mdi:eye"></span> Voir nos démonstrations
+</button>
+</div>
+<div class="flex items-center gap-6 text-sm text-gray-500">
+<div class="flex items-center gap-2"><span class="iconify text-baobab-green text-lg" data-icon="mdi:check-circle"></span>+50 projets livrés</div>
+<div class="flex items-center gap-2"><span class="iconify text-baobab-green text-lg" data-icon="mdi:check-circle"></span>Clients satisfaits</div>
+<div class="flex items-center gap-2"><span class="iconify text-baobab-green text-lg" data-icon="mdi:check-circle"></span>Support 24/7</div>
+</div>
+</div>
+<div class="reveal-right relative">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl">
+<img src="https://picsum.photos/seed/africa-office-team/800/600" alt="Équipe africaine dans un bureau moderne" class="w-full h-auto object-cover">
+<div class="absolute inset-0 bg-gradient-to-t from-baobab-green/20 to-transparent"></div>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-white rounded-xl shadow-lg p-4 flex items-center gap-3 slide-in" style="animation-delay:0.8s">
+<div class="w-10 h-10 rounded-full bg-baobab-gold/20 flex items-center justify-center">
+<span class="iconify text-baobab-gold text-xl" data-icon="mdi:star"></span>
+</div>
+<div><div class="text-sm font-bold text-baobab-text">4.9/5</div><div class="text-xs text-gray-500">Satisfaction client</div></div>
+</div>
+<div class="absolute -top-4 -right-4 bg-white rounded-xl shadow-lg p-4 flex items-center gap-3 slide-in" style="animation-delay:1.2s">
+<div class="w-10 h-10 rounded-full bg-baobab-green/20 flex items-center justify-center">
+<span class="iconify text-baobab-green text-xl" data-icon="mdi:rocket-launch"></span>
+</div>
+<div><div class="text-sm font-bold text-baobab-text">+50</div><div class="text-xs text-gray-500">Projets livrés</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section-pad bg-baobab-section relative">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16 reveal">
+<div class="badge bg-baobab-green/10 text-baobab-green mb-4">Nos Services</div>
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text mb-4">Des solutions digitales <span class="text-baobab-green">complètes</span></h2>
+<p class="text-gray-600 max-w-2xl mx-auto">Nous offrons tout ce dont votre entreprise africaine besoin pour proposerer dans l'économie numérique.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.1s">
+<div class="w-14 h-14 rounded-xl bg-baobab-green/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-green text-3xl" data-icon="mdi:web"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Sites Web Professionnels</h3>
+<p class="text-gray-600 leading-relaxed">Sites vitrines, e-commerce, applications web — des plateformes qui convertissent vos visiteurs en clients.</p>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.2s">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-gold text-3xl" data-icon="mdi:robot"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Intelligence Artificielle</h3>
+<p class="text-gray-600 leading-relaxed">Chatbots, analyse prédictive, assistants virtuels — l'IA au service de votre croissance.</p>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.3s">
+<div class="w-14 h-14 rounded-xl bg-baobab-green/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-green text-3xl" data-icon="mdi:cog-transfer"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Automatisation</h3>
+<p class="text-gray-600 leading-relaxed">Automatisez vos processus : facturation, suivi clients, marketing — économisez temps et ressources.</p>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.4s">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-gold text-3xl" data-icon="mdi:chart-line"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Marketing Digital</h3>
+<p class="text-gray-600 leading-relaxed">SEO, réseaux sociaux, Google Ads — des stratégies qui génèrent du trafic qualifié vers votre entreprise.</p>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.5s">
+<div class="w-14 h-14 rounded-xl bg-baobab-green/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-green text-3xl" data-icon="mdi:cellphone-link"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Outils Numériques</h3>
+<p class="text-gray-600 leading-relaxed">CRM, tableaux de bord, systèmes de réservation — des outils adaptés au marché africain.</p>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.6s">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-6">
+<span class="iconify text-baobab-gold text-3xl" data-icon="mdi:transform"></span>
+</div>
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-3">Transformation Digitale</h3>
+<p class="text-gray-600 leading-relaxed">Accompagnement complet : diagnostic, stratégie, mise en œuvre — votre passage au digital, simplifié.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="why-us" class="section-pad bg-baobab-bg relative">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16 reveal">
+<div class="badge bg-baobab-gold/10 text-baobab-gold mb-4">Pourquoi Baobab Digital</div>
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text mb-4">L'agence qui comprend <span class="text-baobab-green">l'Afrique</span></h2>
+<p class="text-gray-600 max-w-2xl mx-auto">Nous connaissons les défis du marché africain. Nos solutions sont conçues pour proposeer où les autres échouent.</p>
+</div>
+<div class="grid md:grid-cols-4 gap-8 mb-16">
+<div class="text-center reveal" style="transition-delay:0.1s">
+<div class="stat-number" data-target="50">0</div>
+<div class="text-sm text-gray-500 mt-2 font-medium">Projets Livrés</div>
+<div class="w-12 h-1 bg-baobab-gold rounded-full mx-auto mt-3"></div>
+</div>
+<div class="text-center reveal" style="transition-delay:0.2s">
+<div class="stat-number" data-target="40">0</div>
+<div class="text-sm text-gray-500 mt-2 font-medium">Clients Satisfaits</div>
+<div class="w-12 h-1 bg-baobab-gold rounded-full mx-auto mt-3"></div>
+</div>
+<div class="text-center reveal" style="transition-delay:0.3s">
+<div class="stat-number" data-target="3">0</div>
+<div class="text-sm text-gray-500 mt-2 font-medium">Années d'Expérience</div>
+<div class="w-12 h-1 bg-baobab-gold rounded-full mx-auto mt-3"></div>
+</div>
+<div class="text-center reveal" style="transition-delay:0.4s">
+<div class="stat-number" data-target="5">0</div>
+<div class="text-sm text-gray-500 mt-2 font-medium">Pays Couverts</div>
+<div class="w-12 h-1 bg-baobab-gold rounded-full mx-auto mt-3"></div>
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-white rounded-2xl p-8 card-hover reveal">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-green/10 flex items-center justify-center shrink-0">
+<span class="iconify text-baobab-green text-2xl" data-icon="mdi:earth"></span>
+</div>
+<div>
+<h3 class="font-bold text-baobab-text mb-2">Expertise locale africaine</h3>
+<p class="text-gray-600">Nous comprenons les réalités du marché togolais et africain. Paiements mobiles, langues locales, comportements d'achat — chaque solution est adaptée.</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.1s">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-gold/10 flex items-center justify-center shrink-0">
+<span class="iconify text-baobab-gold text-2xl" data-icon="mdi:diamond-stone"></span>
+</div>
+<div>
+<h3 class="font-bold text-baobab-text mb-2">Qualité premium accessible</h3>
+<p class="text-gray-600">Des sites d'un niveau international, à des tarifs adaptés aux PME africaines. Pas de compromis sur la qualité.</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.2s">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-green/10 flex items-center justify-center shrink-0">
+<span class="iconify text-baobab-green text-2xl" data-icon="mdi:headset"></span>
+</div>
+<div>
+<h3 class="font-bold text-baobab-text mb-2">Support continu</h3>
+<p class="text-gray-600">Maintenance, mises à jour, assistance technique — nous restons à vos côté après la livraison du projet.</p>
+</div>
+</div>
+</div>
+<div class="bg-white rounded-2xl p-8 card-hover reveal" style="transition-delay:0.3s">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-gold/10 flex items-center justify-center shrink-0">
+<span class="iconify text-baobab-gold text-2xl" data-icon="mdi:rocket-launch"></span>
+</div>
+<div>
+<h3 class="font-bold text-baobab-text mb-2">Livraison rapide</h3>
+<p class="text-gray-600">Votre site en 7 à 14 jours. Processus optimisé, communication transparente, résultats garantis.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- DEMONSTRATIONS -->
+<section id="demos" class="section-pad bg-baobab-section relative">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-16 reveal">
+<div class="badge bg-baobab-green/10 text-baobab-green mb-4">Nos Démonstrations</div>
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text mb-4">Exemples de sites que nous <span class="text-baobab-green">pouvons créer</span></h2>
+<p class="text-gray-600 max-w-2xl mx-auto">Cliquez sur « Voir la démonstration » pour découvrir un site complet. Chaque secteur possède son identité visuelle unique.</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Hotel -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.1s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/hotel-luxury-africa/600/450" alt="Hôtel Kara Prestige" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-baobab-gold/90 text-white">🏨 Hôtel</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Hôtel Kara Prestige</h3>
+<p class="text-gray-500 text-sm mb-4">Site luxe pour un hôtel haut de gamme au Togo.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-hotel')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Restaurant -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.2s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/african-restaurant-food/600/450" alt="Restaurant Le Baobab" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-baobab-gold/90 text-white">🍽 Restaurant</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Restaurant Le Baobab</h3>
+<p class="text-gray-500 text-sm mb-4">Site gastronomique pour un restaurant africain.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-restaurant')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Pharmacie -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.3s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/pharmacy-store-modern/600/450" alt="Pharmacie Santé Plus" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-baobab-green/90 text-white">💊 Pharmacie</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Pharmacie Santé Plus</h3>
+<p class="text-gray-500 text-sm mb-4">Site médical pour une pharmacie moderne.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-pharmacy')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Clinique -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.4s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/clinic-health-africa/600/450" alt="Clinique Espoir" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-blue-500/90 text-white">🏥 Clinique</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Clinique Espoir</h3>
+<p class="text-gray-500 text-sm mb-4">Site santé premium pour une clinique.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-clinic')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Ecole -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.5s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/school-students-africa/600/450" alt="École Excellence" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-orange-500/90 text-white">🏫 École</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">École Excellence</h3>
+<p class="text-gray-500 text-sm mb-4">Site éducation pour un établissement scolaire.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-school')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Immobilier -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.6s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/real-estate-building-togo/600/450" alt="Immo Togo Habitat" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-indigo-500/90 text-white">🏢 Immobilier</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Immo Togo Habitat</h3>
+<p class="text-gray-500 text-sm mb-4">Site corporate pour une agence immobilière.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-realestate')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Salon -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.7s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/beauty-salon-africa/600/450" alt="Salon Élégance Africa" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-pink-500/90 text-white">💇 Salon</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Salon Élégance Africa</h3>
+<p class="text-gray-500 text-sm mb-4">Site féminin premium pour un salon de beauté.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-salon')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+<!-- Cabinet Avocat -->
+<div class="bg-white rounded-2xl overflow-hidden card-hover reveal" style="transition-delay:0.8s">
+<div class="relative aspect-[4/3] overflow-hidden">
+<img src="https://picsum.photos/seed/law-office-prestige/600/450" alt="Cabinet Justice Plus" class="w-full h-full object-cover">
+<div class="absolute top-4 left-4 badge bg-gray-800/90 text-white">⚖ Cabinet</div>
+</div>
+<div class="p-6">
+<h3 class="font-playfair text-lg font-bold text-baobab-text mb-2">Cabinet Justice Plus</h3>
+<p class="text-gray-500 text-sm mb-4">Site prestige pour un cabinet d'avocats.</p>
+<button class="btn-primary w-full justify-center text-sm" onclick="openDemo('demo-lawyer')">
+<span class="iconify" data-icon="mdi:eye"></span> Voir la démonstration
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- QUOTE FORM -->
+<section id="quote" class="section-pad bg-baobab-bg relative">
+<div class="max-w-3xl mx-auto px-6">
+<div class="text-center mb-12 reveal">
+<div class="badge bg-baobab-gold/10 text-baobab-gold mb-4">Demande de Devis</div>
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text mb-4">Obtenez votre devis <span class="text-baobab-green">personnalisé</span></h2>
+<p class="text-gray-600">Remplissez le formulaire et recevez votre devis instantly via WhatsApp.</p>
+</div>
+<form id="quote-form" class="bg-white rounded-2xl shadow-lg p-8 md:p-12 reveal">
+<div class="grid md:grid-cols-2 gap-6 mb-6">
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Nom complet *</label>
+<input type="text" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text" placeholder="Votre nom">
+</div>
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Entreprise *</label>
+<input type="text" name="company" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text" placeholder="Nom de votre entreprise">
+</div>
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Téléphone *</label>
+<input type="tel" name="phone" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text" placeholder="+228 XXXXXXXX">
+</div>
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Email *</label>
+<input type="email" name="email" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text" placeholder="votre@email.com">
+</div>
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Type de projet *</label>
+<select name="project" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text bg-white">
+<option value="">Choisir un projet</option>
+<option value="Site vitrine">Site vitrine</option>
+<option value="Site e-commerce">Site e-commerce</option>
+<option value="Application web">Application web</option>
+<option value="Solution IA">Solution IA</option>
+<option value="Automatisation">Automatisation</option>
+<option value="Marketing digital">Marketing digital</option>
+<option value="Transformation digitale">Transformation digitale</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-baobab-text mb-2">Budget estimé</label>
+<select name="budget" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text bg-white">
+<option value="">Choisir un budget</option>
+<option value="50 000 - 150 000 FCFA">50 000 - 150 000 FCFA</option>
+<option value="150 000 - 300 000 FCFA">150 000 - 300 000 FCFA</option>
+<option value="300 000 - 500 000 FCFA">300 000 - 500 000 FCFA</option>
+<option value="500 000 - 1 000 000 FCFA">500 000 - 1 000 000 FCFA</option>
+<option value="1 000 000+ FCFA">1 000 000+ FCFA</option>
+</select>
+</div>
+</div>
+<div class="mb-6">
+<label class="block text-sm font-medium text-baobab-text mb-2">Message</label>
+<textarea name="message" rows="4" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-green focus:ring-2 focus:ring-baobab-green/20 outline-none transition text-baobab-text resize-none" placeholder="Décrivez votre projet en quelques lignes..."></textarea>
+</div>
+<button type="submit" class="btn-primary w-full justify-center text-base">
+<span class="iconify" data-icon="mdi:whatsapp"></span> Envoyer via WhatsApp
+</button>
+<p class="text-center text-sm text-gray-500 mt-4">Votre devis sera envoyé directement sur WhatsApp. Vous n'avez plus qu'à cliquer sur Envoyer.</p>
+</form>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-baobab-text text-white py-16">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-4 gap-12 mb-12">
+<div>
+<div class="flex items-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-baobab-green flex items-center justify-center">
+<span class="iconify text-white text-xl" data-icon="mdi:tree"></span>
+</div>
+<span class="font-playfair font-bold text-xl">Baobab<span class="text-baobab-gold"> Digital</span></span>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed">Transformation digitale pour les entreprises africaines. Sites web, IA, automatisation.</p>
+</div>
+<div>
+<h4 class="font-bold text-sm mb-4 text-baobab-gold">Services</h4>
+<ul class="space-y-2 text-sm text-gray-400">
+<li>Sites Web Professionnels</li>
+<li>Intelligence Artificielle</li>
+<li>Automatisation</li>
+<li>Marketing Digital</li>
+<li>Outils Numériques</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-sm mb-4 text-baobab-gold">Contact</h4>
+<ul class="space-y-2 text-sm text-gray-400">
+<li>Lomé, Togo</li>
+<li>+228 90 XX XX XX</li>
+<li>contact@baobabdigital.com</li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-sm mb-4 text-baobab-gold">Suivez-nous</h4>
+<div class="flex gap-3">
+<a href="#" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-baobab-green transition"><span class="iconify text-lg" data-icon="mdi:facebook"></span></a>
+<a href="#" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-baobab-green transition"><span class="iconify text-lg" data-icon="mdi:instagram"></span></a>
+<a href="#" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-baobab-green transition"><span class="iconify text-lg" data-icon="mdi:twitter"></span></a>
+<a href="#" class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center hover:bg-baobab-green transition"><span class="iconify text-lg" data-icon="mdi:linkedin"></span></a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-gray-500">© 2025 Baobab Digital. Tous droits réservés.</p>
+<p class="text-sm text-gray-500">Proposerer avec <span class="text-baobab-green">🌿</span> au Togo</p>
+</div>
+</div>
+</footer>
+
+</div><!-- END MAIN SITE -->
+
+
+<!-- ========== DEMO 1: HOTEL KARA PRESTIGE ========== -->
+<div id="demo-hotel" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Playfair Display',serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-baobab-gold flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:hotel"></span></div>
+<span class="font-playfair font-bold text-xl text-baobab-text">Kara <span class="text-baobab-gold">Prestige</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('hotel-hero');return false" class="hover:text-baobab-gold transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('hotel-services');return false" class="hover:text-baobab-gold transition">Chambres</a>
+<a href="#" onclick="scrollDemoTo('hotel-gallery');return false" class="hover:text-baobab-gold transition">Galerie</a>
+<a href="#" onclick="scrollDemoTo('hotel-about');return false" class="hover:text-baobab-gold transition">À propos</a>
+<a href="#" onclick="scrollDemoTo('hotel-contact');return false" class="hover:text-baobab-gold transition">Contact</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="hotel-hero" class="relative min-h-[70vh] flex items-center overflow-hidden">
+<img src="https://picsum.photos/seed/luxury-hotel-pool-africa/1400/700" alt="Hôtel Kara Prestige" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 py-20">
+<div class="badge bg-baobab-gold/90 text-white mb-4">★★★★★ Hôtel de Luxe</div>
+<h1 class="font-playfair text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">L'Excellence de<br>l'Hébergement au <span class="text-baobab-gold">Togo</span></h1>
+<p class="text-lg text-white/80 mb-8 max-w-xl">Découvrez le raffinement au cœur de Kara. Chambres premium, restaurant gastronomique, spa exclusif.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-baobab-gold text-black px-8 py-4 rounded-xl font-bold hover:bg-yellow-500 transition text-base">Réserver maintenant</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-black transition text-base">Nos chambres</button>
+</div>
+</div>
+</section>
+
+<section id="hotel-services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text text-center mb-4">Nos <span class="text-baobab-gold">Chambres & Suites</span></h2>
+<p class="text-gray-600 text-center mb-12 max-w-2xl mx-auto">Un confort incomparable, pensé pour votre bien-être.</p>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/hotel-room-standard/600/400" alt="Chambre Standard" class="w-full h-48 object-cover">
+<div class="p-6">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-2">Chambre Standard</h3>
+<p class="text-gray-500 text-sm mb-4">Climatisation, WiFi, TV LED, salle de bain privative.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-baobab-gold">45 000 <span class="text-sm">FCFA/nuit</span></span>
+<button class="bg-baobab-gold text-black px-4 py-2 rounded-lg font-semibold text-sm hover:bg-yellow-500 transition">Réserver</button>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/hotel-room-deluxe/600/400" alt="Suite Deluxe" class="w-full h-48 object-cover">
+<div class="p-6">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-2">Suite Deluxe</h3>
+<p class="text-gray-500 text-sm mb-4">Minibar, balcony, king bed, room service 24h.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-baobab-gold">85 000 <span class="text-sm">FCFA/nuit</span></span>
+<button class="bg-baobab-gold text-black px-4 py-2 rounded-lg font-semibold text-sm hover:bg-yellow-500 transition">Réserver</button>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/hotel-suite-presidential/600/400" alt="Suite Présidentielle" class="w-full h-48 object-cover">
+<div class="p-6">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-2">Suite Présidentielle</h3>
+<p class="text-gray-500 text-sm mb-4">Salon privé, jacuzzi, terrasse panoramique, butler.</p>
+<div class="flex items-center justify-between">
+<span class="text-2xl font-bold text-baobab-gold">150 000 <span class="text-sm">FCFA/nuit</span></span>
+<button class="bg-baobab-gold text-black px-4 py-2 rounded-lg font-semibold text-sm hover:bg-yellow-500 transition">Réserver</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="hotel-gallery" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Notre <span class="text-baobab-gold">Galerie</span></h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<img src="https://picsum.photos/seed/hotel-lobby-luxury/400/400" alt="Lobby" class="w-full h-40 md:h-56 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/hotel-pool-night/400/400" alt="Piscine" class="w-full h-40 md:h-56 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/hotel-spa-relax/400/400" alt="Spa" class="w-full h-40 md:h-56 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/hotel-restaurant-dining/400/400" alt="Restaurant" class="w-full h-40 md:h-56 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+</div>
+</div>
+</section>
+
+<section id="hotel-about" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<img src="https://picsum.photos/seed/african-hotel-staff/600/500" alt="Notre équipe" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+<div>
+<h2 class="font-playfair text-3xl font-bold text-baobab-text mb-6">À propos de <span class="text-baobab-gold">Kara Prestige</span></h2>
+<p class="text-gray-600 leading-relaxed mb-4">Fondé en 2018, l'Hôtel Kara Prestige est la référence de l'hébergement haut de gamme dans la région de Kara. Notre engagement : offrir une expérience inoubliable, alliant confort moderne et chaleur africaine.</p>
+<p class="text-gray-600 leading-relaxed mb-6">Avec 45 chambres et suites, un restaurant gastronomique, un spa de 200m² et une piscine à débordement, chaque détail est pensu pour votre satisfaction.</p>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-gray-50 rounded-xl p-4 text-center"><div class="text-2xl font-bold text-baobab-gold">45</div><div class="text-sm text-gray-500">Chambres</div></div>
+<div class="bg-gray-50 rounded-xl p-4 text-center"><div class="text-2xl font-bold text-baobab-gold">98%</div><div class="text-sm text-gray-500">Satisfaction</div></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Ce que nos <span class="text-baobab-gold">clients</span> disent</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-2xl p-6 shadow-sm">
+<div class="flex items-center gap-1 mb-3 text-baobab-gold"><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span></div>
+<p class="text-gray-600 text-sm mb-4">"Un séjour exceptionnel ! Le personnel est attentionné, les chambres sont impeccables. Je recommande vivement."</p>
+<div class="text-sm font-bold text-baobab-text">— Aminata D., Lomé</div>
+</div>
+<div class="bg-white rounded-2xl p-6 shadow-sm">
+<div class="flex items-center gap-1 mb-3 text-baobab-gold"><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span></div>
+<p class="text-gray-600 text-sm mb-4">"Le spa est divin et la piscine à débordement offre une vue magnifique. Kara Prestige est un bijou."</p>
+<div class="text-sm font-bold text-baobab-text">— Jean-Pierre K., Paris</div>
+</div>
+<div class="bg-white rounded-2xl p-6 shadow-sm">
+<div class="flex items-center gap-1 mb-3 text-baobab-gold"><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star"></span><span class="iconify" data-icon="mdi:star-half-full"></span></div>
+<p class="text-gray-600 text-sm mb-4">"Pour un séminaire d'entreprise, c'est l'endroit idéal. Salles équipées, service impeccable."</p>
+<div class="text-sm font-bold text-baobab-text">— Kofi M., Accra</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="hotel-contact" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Contactez-<span class="text-baobab-gold">nous</span></h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-gold/10 flex items-center justify-center shrink-0"><span class="iconify text-baobab-gold text-2xl" data-icon="mdi:map-marker"></span></div>
+<div><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600">Avenue de la Paix, Kara, Togo</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-gold/10 flex items-center justify-center shrink-0"><span class="iconify text-baobab-gold text-2xl" data-icon="mdi:phone"></span></div>
+<div><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600">+228 26 00 12 34</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-baobab-gold/10 flex items-center justify-center shrink-0"><span class="iconify text-baobab-gold text-2xl" data-icon="mdi:email"></span></div>
+<div><h4 class="font-bold text-baobab-text">Email</h4><p class="text-gray-600">reservation@karaprestige.com</p></div>
+</div>
+</div>
+<div class="mt-8 bg-gray-100 rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-6">Formulaire de réservation</h3>
+<div class="space-y-4">
+<input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-gold outline-none">
+<input type="email" placeholder="Votre email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-gold outline-none">
+<input type="date" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-gold outline-none">
+<select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-baobab-gold outline-none bg-white">
+<option>Chambre Standard</option><option>Suite Deluxe</option><option>Suite Présidentielle</option>
+</select>
+<button class="bg-baobab-gold text-black w-full py-4 rounded-xl font-bold hover:bg-yellow-500 transition">Envoyer la demande</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-baobab-text text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="flex items-center justify-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-baobab-gold flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:hotel"></span></div>
+<span class="font-playfair font-bold text-xl">Kara <span class="text-baobab-gold">Prestige</span></span>
+</div>
+<p class="text-gray-400 text-sm mb-4">Avenue de la Paix, Kara, Togo · +228 26 00 12 34</p>
+<p class="text-gray-500 text-xs">© 2025 Hôtel Kara Prestige — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 2: RESTAURANT LE BAOBAB ========== -->
+<div id="demo-restaurant" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Playfair Display',serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl flex items-center justify-center" style="background:#8B4513"><span class="iconify text-white text-xl" data-icon="mdi:silverware-fork-knife"></span></div>
+<span class="font-playfair font-bold text-xl text-baobab-text">Le <span style="color:#8B4513">Baobab</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('resto-hero');return false" class="hover:text-[#8B4513] transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('resto-menu');return false" class="hover:text-[#8B4513] transition">Menu</a>
+<a href="#" onclick="scrollDemoTo('resto-gallery');return false" class="hover:text-[#8B4513] transition">Galerie</a>
+<a href="#" onclick="scrollDemoTo('resto-about');return false" class="hover:text-[#8B4513] transition">À propos</a>
+<a href="#" onclick="scrollDemoTo('resto-contact');return false" class="hover:text-[#8B4513] transition">Contact</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="resto-hero" class="relative min-h-[70vh] flex items-center overflow-hidden">
+<img src="https://picsum.photos/seed/african-food-gourmet/1400/700" alt="Restaurant Le Baobab" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-[#8B4513]/80 via-[#8B4513]/50 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 py-20">
+<div class="badge bg-white/20 text-white mb-4">🍽 Gastronomie Africaine</div>
+<h1 class="font-playfair text-4xl md:text-6xl font-bold text-white mb-4">La Gastronomie<br>Africaine <span class="text-baobab-gold">Réinventée</span></h1>
+<p class="text-lg text-white/80 mb-8 max-w-xl">Saveurs authentiques, présentation raffinée. Le meilleur de la cuisine togolaise dans un cadre exceptionnel.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-baobab-gold text-black px-8 py-4 rounded-xl font-bold hover:bg-yellow-500 transition">Réserver une table</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-[#8B4513] transition">Voir le menu</button>
+</div>
+</div>
+</section>
+
+<section id="resto-menu" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl md:text-4xl font-bold text-baobab-text text-center mb-4">Notre <span style="color:#8B4513">Menu</span></h2>
+<p class="text-gray-600 text-center mb-12">Des plats qui racontent l'Afrique</p>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-gray-50 rounded-2xl p-6 flex gap-4 items-center card-hover">
+<img src="https://picsum.photos/seed/african-dish-platter/200/200" alt="Plat" class="w-24 h-24 rounded-xl object-cover shrink-0">
+<div>
+<h3 class="font-playfair font-bold text-baobab-text">Fufu & Sauce Graine</h3>
+<p class="text-gray-500 text-sm mb-2">Pâte de manioc, sauce de palme traditionnelle</p>
+<span class="font-bold text-[#8B4513]">8 500 FCFA</span>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-6 flex gap-4 items-center card-hover">
+<img src="https://picsum.photos/seed/grilled-fish-african/200/200" alt="Plat" class="w-24 h-24 rounded-xl object-cover shrink-0">
+<div>
+<h3 class="font-playfair font-bold text-baobab-text">Poisson Braisé Adobo</h3>
+<p class="text-gray-500 text-sm mb-2">Poisson frais, marinade épicée, accompagnements</p>
+<span class="font-bold text-[#8B4513]">12 000 FCFA</span>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-6 flex gap-4 items-center card-hover">
+<img src="https://picsum.photos/seed/african-rice-jollof/200/200" alt="Plat" class="w-24 h-24 rounded-xl object-cover shrink-0">
+<div>
+<h3 class="font-playfair font-bold text-baobab-text">Riz Jollof Premium</h3>
+<p class="text-gray-500 text-sm mb-2">Riz aux tomates épicées, poulet fumé</p>
+<span class="font-bold text-[#8B4513]">7 500 FCFA</span>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl p-6 flex gap-4 items-center card-hover">
+<img src="https://picsum.photos/seed/dessert-african-sweet/200/200" alt="Plat" class="w-24 h-24 rounded-xl object-cover shrink-0">
+<div>
+<h3 class="font-playfair font-bold text-baobab-text">Dessert Mangue-Baobab</h3>
+<p class="text-gray-500 text-sm mb-2">Tarte mangue locale, glace fruit de baobab</p>
+<span class="font-bold text-[#8B4513]">4 500 FCFA</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="resto-gallery" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Ambiance & <span style="color:#8B4513">Décors</span></h2>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<img src="https://picsum.photos/seed/restaurant-interior-warm/500/400" alt="Intérieur" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/restaurant-terrace/500/400" alt="Terrasse" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/chef-cooking-kitchen/500/400" alt="Chef" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+</div>
+</div>
+</section>
+
+<section id="resto-about" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<img src="https://picsum.photos/seed/african-chef-portrait/600/500" alt="Chef" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+<div>
+<h2 class="font-playfair text-3xl font-bold text-baobab-text mb-6">Notre <span style="color:#8B4513">Chef</span></h2>
+<p class="text-gray-600 leading-relaxed mb-4">Chef Adovi Kossi, 20 ans d'expérience, formé à Paris et Dakar. Sa vision : réinventer la cuisine togolaise avec technique et passion.</p>
+<p class="text-gray-600 leading-relaxed mb-6">Chaque plat est une histoire. Chaque saveur, un voyage. Au Baobab, nous célébrons l'héritage culinaire de l'Afrique.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="resto-contact" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Réservez votre <span style="color:#8B4513">table</span></h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#8B4513]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#8B4513] text-2xl" data-icon="mdi:map-marker"></span></div>
+<div><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600">Rue du Commerce, Lomé, Togo</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#8B4513]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#8B4513] text-2xl" data-icon="mdi:phone"></span></div>
+<div><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600">+228 22 00 45 67</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#8B4513]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#8B4513] text-2xl" data-icon="mdi:clock"></span></div>
+<div><h4 class="font-bold text-baobab-text">Horaires</h4><p class="text-gray-600">Lundi-Dimanche : 11h - 23h</p></div>
+</div>
+<div class="mt-6 bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+<div class="bg-white rounded-2xl p-8">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-6">Réservation</h3>
+<div class="space-y-4">
+<input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none">
+<input type="tel" placeholder="+228 XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none">
+<input type="date" class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none">
+<select class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none bg-white">
+<option>2 personnes</option><option>4 personnes</option><option>6 personnes</option><option>8+ personnes</option>
+</select>
+<button class="bg-[#8B4513] text-white w-full py-4 rounded-xl font-bold hover:bg-[#6d3610] transition">Confirmer la réservation</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-[#3e2415] text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="flex items-center justify-center gap-3 mb-4">
+<div class="w-10 h-10 rounded-xl bg-[#8B4513] flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:silverware-fork-knife"></span></div>
+<span class="font-playfair font-bold text-xl">Le <span class="text-baobab-gold">Baobab</span></span>
+</div>
+<p class="text-gray-300 text-sm mb-4">Rue du Commerce, Lomé, Togo · +228 22 00 45 67</p>
+<p class="text-gray-400 text-xs">© 2025 Restaurant Le Baobab — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 3: PHARMACIE SANTE PLUS ========== -->
+<div id="demo-pharmacy" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Inter',sans-serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-teal-600 flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:medical-bag"></span></div>
+<span class="font-bold text-xl text-baobab-text">Santé<span class="text-teal-600"> Plus</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('pharma-hero');return false" class="hover:text-teal-600 transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('pharma-services');return false" class="hover:text-teal-600 transition">Services</a>
+<a href="#" onclick="scrollDemoTo('pharma-products');return false" class="hover:text-teal-600 transition">Produits</a>
+<a href="#" onclick="scrollDemoTo('pharma-contact');return false" class="hover:text-teal-600 transition">Contact</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="pharma-hero" class="relative min-h-[60vh] flex items-center bg-gradient-to-br from-teal-50 via-white to-teal-100">
+<div class="max-w-7xl mx-auto px-6 py-20">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<div class="badge bg-teal-100 text-teal-700 mb-4">💊 Votre Santé, Notre Priorité</div>
+<h1 class="text-4xl md:text-5xl font-bold text-baobab-text mb-4">Pharmacie <span class="text-teal-600">Santé Plus</span></h1>
+<p class="text-gray-600 text-lg mb-8">Médicaments, conseils pharmaceutiques, produits de santé — tout pour votre bien-être, au cœur de Lomé.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-teal-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-teal-700 transition">Nos services</button>
+<button class="border-2 border-teal-600 text-teal-600 px-8 py-4 rounded-xl font-bold hover:bg-teal-600 hover:text-white transition">Commander en ligne</button>
+</div>
+</div>
+<div class="flex justify-center">
+<img src="https://picsum.photos/seed/pharmacy-modern-store/600/500" alt="Pharmacie Santé Plus" class="rounded-2xl shadow-lg w-full max-w-md object-cover">
+</div>
+</div>
+</div>
+</section>
+
+<section id="pharma-services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-teal-600">Services</span></h2>
+<div class="grid md:grid-cols-4 gap-6">
+<div class="bg-teal-50 rounded-2xl p-6 text-center card-hover">
+<div class="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-teal-600 text-3xl" data-icon="mdi:pill"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Vente Médicaments</h3>
+<p class="text-gray-500 text-sm">Large stock, médicaments certifiés, prix compétitifs.</p>
+</div>
+<div class="bg-teal-50 rounded-2xl p-6 text-center card-hover">
+<div class="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-teal-600 text-3xl" data-icon="mdi:stethoscope"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Conseils Pharmaceutiques</h3>
+<p class="text-gray-500 text-sm">Pharmacien diplômé disponible pour vous guider.</p>
+</div>
+<div class="bg-teal-50 rounded-2xl p-6 text-center card-hover">
+<div class="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-teal-600 text-3xl" data-icon="mdi:truck-delivery"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Livraison à Domicile</h3>
+<p class="text-gray-500 text-sm">Livraison rapide dans tout Lomé — 30 minutes.</p>
+</div>
+<div class="bg-teal-50 rounded-2xl p-6 text-center card-hover">
+<div class="w-14 h-14 rounded-xl bg-teal-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-teal-600 text-3xl" data-icon="mdi:test-tube"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Analyses & Tests</h3>
+<p class="text-gray-500 text-sm">Glycémie, tension, tests rapides sur site.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pharma-products" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Catégories <span class="text-teal-600">Produits</span></h2>
+<div class="grid md:grid-cols-3 gap-6">
+<div class="bg-white rounded-2xl p-6 card-hover">
+<h3 class="font-bold text-baobab-text mb-3">Médicaments OTC</h3>
+<p class="text-gray-500 text-sm mb-4">Antalgiques, vitamines, anti-inflammatoires — sans ordonnance.</p>
+<span class="text-teal-600 font-semibold text-sm">Voir le catalogue →</span>
+</div>
+<div class="bg-white rounded-2xl p-6 card-hover">
+<h3 class="font-bold text-baobab-text mb-3">Produits Para-pharmaceutiques</h3>
+<p class="text-gray-500 text-sm mb-4">Cosmétiques, compléments alimentaires, hygiene.</p>
+<span class="text-teal-600 font-semibold text-sm">Voir le catalogue →</span>
+</div>
+<div class="bg-white rounded-2xl p-6 card-hover">
+<h3 class="font-bold text-baobab-text mb-3">Matériel Médical</h3>
+<p class="text-gray-500 text-sm mb-4">Tensiomètres, thermomètres, bandages, orthèses.</p>
+<span class="text-teal-600 font-semibold text-sm">Voir le catalogue →</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-white">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-2xl font-bold text-baobab-text text-center mb-8">Questions <span class="text-teal-600">Fréquentes</span></h2>
+<div class="space-y-4">
+<div class="bg-gray-50 rounded-xl p-4 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex justify-between items-center font-semibold text-baobab-text"><span>Proposez-vous la livraison ?</span><span class="iconify text-xl text-teal-600 transition-transform" data-icon="mdi:chevron-down"></span></div>
+<div class="faq-answer text-gray-600 text-sm">Oui ! Livraison gratuite dans Lomé pour commandes supérieures à 5 000 FCFA. Livraison en 30 minutes.</div>
+</div>
+<div class="bg-gray-50 rounded-xl p-4 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex justify-between items-center font-semibold text-baobab-text"><span>Quels sont vos horaires ?</span><span class="iconify text-xl text-teal-600 transition-transform" data-icon="mdi:chevron-down"></span></div>
+<div class="faq-answer text-gray-600 text-sm">Ouvert 7j/7 : Lundi-Samedi 7h-22h, Dimanche 8h-20h. Service de nuit disponible.</div>
+</div>
+<div class="bg-gray-50 rounded-xl p-4 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex justify-between items-center font-semibold text-baobab-text"><span>Acceptez-vous les ordonnances ?</span><span class="iconify text-xl text-teal-600 transition-transform" data-icon="mdi:chevron-down"></span></div>
+<div class="faq-answer text-gray-600 text-sm">Absolument. Notre pharmacien vérifie chaque ordonnance et vous guide sur les posologies.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pharma-contact" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold text-baobab-text mb-4">Contactez <span class="text-teal-600">Santé Plus</span></h2>
+<div class="grid md:grid-cols-3 gap-6 mt-8">
+<div class="bg-white rounded-xl p-6"><span class="iconify text-teal-600 text-3xl mb-2" data-icon="mdi:map-marker"></span><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600 text-sm">Boulevard du Mono, Lomé, Togo</p></div>
+<div class="bg-white rounded-xl p-6"><span class="iconify text-teal-600 text-3xl mb-2" data-icon="mdi:phone"></span><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600 text-sm">+228 22 00 78 90</p></div>
+<div class="bg-white rounded-xl p-6"><span class="iconify text-teal-600 text-3xl mb-2" data-icon="mdi:clock"></span><h4 class="font-bold text-baobab-text">Horaires</h4><p class="text-gray-600 text-sm">7j/7 · 7h-22h</p></div>
+</div>
+<div class="mt-8 bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200 max-w-2xl mx-auto">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</section>
+
+<footer class="bg-teal-800 text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Boulevard du Mono, Lomé, Togo · +228 22 00 78 90</p>
+<p class="text-xs text-teal-200">© 2025 Pharmacie Santé Plus — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 4: CLINIQUE ESPoir ========== -->
+<div id="demo-clinic" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Inter',sans-serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:hospital-box"></span></div>
+<span class="font-bold text-xl text-baobab-text">Clinique <span class="text-blue-600">Espoir</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('clinic-hero');return false" class="hover:text-blue-600 transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('clinic-services');return false" class="hover:text-blue-600 transition">Spécialités</a>
+<a href="#" onclick="scrollDemoTo('clinic-team');return false" class="hover:text-blue-600 transition">Médecins</a>
+<a href="#" onclick="scrollDemoTo('clinic-contact');return false" class="hover:text-blue-600 transition">Contact</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="clinic-hero" class="relative min-h-[70vh] flex items-center overflow-hidden">
+<img src="https://picsum.photos/seed/modern-clinic-building/1400/700" alt="Clinique Espoir" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-blue-900/80 via-blue-800/50 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 py-20">
+<div class="badge bg-white/20 text-white mb-4">🏥 Santé Premium</div>
+<h1 class="text-4xl md:text-5xl font-bold text-white mb-4">Des Soins d'Excellence<br>pour Votre <span class="text-blue-200">Bien-être</span></h1>
+<p class="text-lg text-white/80 mb-8 max-w-xl">Clinique Espoir : équipements modernes, médecins spécialisés, soins personnalisés. Votre santé mérite le meilleur.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-blue-500 text-white px-8 py-4 rounded-xl font-bold hover:bg-blue-600 transition">Prendre rendez-vous</button>
+<button class="border-2 border-white/50 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-blue-800 transition">Nos spécialités</button>
+</div>
+</div>
+</section>
+
+<section id="clinic-services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-blue-600">Spécialités</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:heart-pulse"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Cardiologie</h3>
+<p class="text-gray-500 text-sm">ECG, échographie cardiaque, suivi des pathologies cardiovasculaires.</p>
+</div>
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:bone"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Orthopédie</h3>
+<p class="text-gray-500 text-sm">Fractures, arthrose, chirurgie articulaire, rééducation.</p>
+</div>
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:baby-face-outline"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Pédiatrie</h3>
+<p class="text-gray-500 text-sm">Soins enfants, vaccination, suivi croissance, urgences pédiatriques.</p>
+</div>
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:eye"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Ophtalmologie</h3>
+<p class="text-gray-500 text-sm">Consultations visuelles, chirurgie oculaire, lunettes.</p>
+</div>
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:tooth"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Dentisterie</h3>
+<p class="text-gray-500 text-sm">Soins dentaires, prothèses, implants, blanchiment.</p>
+</div>
+<div class="bg-blue-50 rounded-2xl p-8 card-hover">
+<div class="w-14 h-14 rounded-xl bg-blue-100 flex items-center justify-center mb-4"><span class="iconify text-blue-600 text-3xl" data-icon="mdi:head-snowflake-outline"></span></div>
+<h3 class="font-bold text-baobab-text mb-2">Gynécologie</h3>
+<p class="text-gray-500 text-sm">Suivi grossesse, échographie, consultations femme.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="clinic-team" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Notre <span class="text-blue-600">Équipe</span></h2>
+<div class="grid md:grid-cols-4 gap-6">
+<div class="bg-white rounded-2xl p-6 text-center card-hover">
+<img src="https://picsum.photos/seed/african-doctor-man/200/200" alt="Dr" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-bold text-baobab-text">Dr. Kossi A.</h4>
+<p class="text-blue-600 text-sm">Cardiologue</p>
+</div>
+<div class="bg-white rounded-2xl p-6 text-center card-hover">
+<img src="https://picsum.photos/seed/african-doctor-woman/200/200" alt="Dr" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-bold text-baobab-text">Dr. Aminata D.</h4>
+<p class="text-blue-600 text-sm">Pédiatre</p>
+</div>
+<div class="bg-white rounded-2xl p-6 text-center card-hover">
+<img src="https://picsum.photos/seed/african-surgeon/200/200" alt="Dr" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-bold text-baobab-text">Dr. Mensah K.</h4>
+<p class="text-blue-600 text-sm">Orthopédiste</p>
+</div>
+<div class="bg-white rounded-2xl p-6 text-center card-hover">
+<img src="https://picsum.photos/seed/african-female-doctor/200/200" alt="Dr" class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-bold text-baobab-text">Dr. Essohana T.</h4>
+<p class="text-blue-600 text-sm">Gynécologue</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="clinic-contact" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Prendre <span class="text-blue-600">Rendez-vous</span></h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="bg-blue-50 rounded-2xl p-8">
+<h3 class="font-bold text-baobab-text mb-6">Formulaire</h3>
+<div class="space-y-4">
+<input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl border border-blue-200 outline-none focus:border-blue-500">
+<input type="tel" placeholder="+228 XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-blue-200 outline-none focus:border-blue-500">
+<select class="w-full px-4 py-3 rounded-xl border border-blue-200 outline-none bg-white focus:border-blue-500">
+<option>Cardiologie</option><option>Pédiatrie</option><option>Orthopédie</option><option>Ophtalmologie</option><option>Dentisterie</option><option>Gynécologie</option>
+</select>
+<input type="date" class="w-full px-4 py-3 rounded-xl border border-blue-200 outline-none focus:border-blue-500">
+<button class="bg-blue-600 text-white w-full py-4 rounded-xl font-bold hover:bg-blue-700 transition">Confirmer</button>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center shrink-0"><span class="iconify text-blue-600 text-2xl" data-icon="mdi:map-marker"></span></div>
+<div><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600">Rue de l'Hôpital, Lomé, Togo</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center shrink-0"><span class="iconify text-blue-600 text-2xl" data-icon="mdi:phone"></span></div>
+<div><h4 class="font-bold text-baobab-text">Urgences</h4><p class="text-gray-600">+228 22 00 11 22</p></div>
+</div>
+<div class="mt-6 bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-blue-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Rue de l'Hôpital, Lomé, Togo · +228 22 00 11 22</p>
+<p class="text-xs text-blue-200">© 2025 Clinique Espoir — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 5: ECOLE EXCELLENCE ========== -->
+<div id="demo-school" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Inter',sans-serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-indigo-600 flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:school"></span></div>
+<span class="font-bold text-xl text-baobab-text">École <span class="text-indigo-600">Excellence</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('school-hero');return false" class="hover:text-indigo-600 transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('school-programs');return false" class="hover:text-indigo-600 transition">Programmes</a>
+<a href="#" onclick="scrollDemoTo('school-about');return false" class="hover:text-indigo-600 transition">À propos</a>
+<a href="#" onclick="scrollDemoTo('school-contact');return false" class="hover:text-indigo-600 transition">Inscription</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="school-hero" class="relative min-h-[60vh] flex items-center bg-gradient-to-br from-indigo-50 via-white to-orange-50 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 py-20">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<div class="badge bg-orange-100 text-orange-700 mb-4">🏫 Éducation d'Excellence</div>
+<h1 class="text-4xl md:text-5xl font-bold text-baobab-text mb-4">L'Éducation qui<br><span class="text-indigo-600">Transforme</span> les Destins</h1>
+<p class="text-gray-600 text-lg mb-8">De la maternelle au lycée, nous formons les leaders de demain. Pédagogie moderne, résultats exceptionnels.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-indigo-700 transition">Inscrire mon enfant</button>
+<button class="border-2 border-orange-500 text-orange-600 px-8 py-4 rounded-xl font-bold hover:bg-orange-500 hover:text-white transition">Nos programmes</button>
+</div>
+</div>
+<div class="flex justify-center">
+<img src="https://picsum.photos/seed/african-students-school/600/500" alt="Étudiants" class="rounded-2xl shadow-lg w-full max-w-md object-cover">
+</div>
+</div>
+</div>
+</section>
+
+<section id="school-programs" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-indigo-600">Programmes</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-indigo-50 rounded-2xl p-8 card-hover border-t-4 border-orange-400">
+<h3 class="font-bold text-baobab-text mb-2 text-lg">Maternelle</h3>
+<p class="text-gray-500 text-sm mb-4">3-5 ans · Éveil, motricité, premiers apprentissages</p>
+<div class="text-2xl font-bold text-indigo-600">75 000 <span class="text-sm font-normal">FCFA/an</span></div>
+</div>
+<div class="bg-indigo-50 rounded-2xl p-8 card-hover border-t-4 border-indigo-500">
+<h3 class="font-bold text-baobab-text mb-2 text-lg">Primaire</h3>
+<p class="text-gray-500 text-sm mb-4">6-11 ans · CP au CM2, bases solides</p>
+<div class="text-2xl font-bold text-indigo-600">120 000 <span class="text-sm font-normal">FCFA/an</span></div>
+</div>
+<div class="bg-indigo-50 rounded-2xl p-8 card-hover border-t-4 border-indigo-700">
+<h3 class="font-bold text-baobab-text mb-2 text-lg">Secondaire</h3>
+<p class="text-gray-500 text-sm mb-4">12-17 ans · 6ème à Terminale, toutes séries</p>
+<div class="text-2xl font-bold text-indigo-600">180 000 <span class="text-sm font-normal">FCFA/an</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="school-about" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-3xl font-bold text-baobab-text mb-6">Pourquoi <span class="text-indigo-600">Excellence</span> ?</h2>
+<p class="text-gray-600 leading-relaxed mb-4">Fondée en 2015, l'École Excellence est née de la conviction que chaque enfant togolais mérite une éducation de premier plan.</p>
+<div class="space-y-4 mb-6">
+<div class="flex items-center gap-3"><span class="iconify text-indigo-600 text-xl" data-icon="mdi:check-circle"></span><span class="text-baobab-text">95% de réussite au BEPC et BAC</span></div>
+<div class="flex items-center gap-3"><span class="iconify text-indigo-600 text-xl" data-icon="mdi:check-circle"></span><span class="text-baobab-text">Laboratoire informatique équipé</span></div>
+<div class="flex items-center gap-3"><span class="iconify text-indigo-600 text-xl" data-icon="mdi:check-circle"></span><span class="text-baobab-text">Activités parascolaires riches</span></div>
+<div class="flex items-center gap-3"><span class="iconify text-indigo-600 text-xl" data-icon="mdi:check-circle"></span><span class="text-baobab-text">Transport scolaire disponible</span></div>
+</div>
+</div>
+<img src="https://picsum.photos/seed/african-school-campus/600/500" alt="Campus" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+</div>
+</div>
+</section>
+
+<section id="school-contact" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold text-baobab-text mb-12">Inscrire votre <span class="text-indigo-600">enfant</span></h2>
+<div class="grid md:grid-cols-3 gap-6 mb-8">
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-indigo-600 text-3xl mb-2" data-icon="mdi:map-marker"></span><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600 text-sm">Quartier Hedzanawoé, Lomé, Togo</p></div>
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-indigo-600 text-3xl mb-2" data-icon="mdi:phone"></span><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600 text-sm">+228 22 00 33 44</p></div>
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-indigo-600 text-3xl mb-2" data-icon="mdi:email"></span><h4 class="font-bold text-baobab-text">Email</h4><p class="text-gray-600 text-sm">info@ecoleexcellence.tg</p></div>
+</div>
+<div class="bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200 max-w-2xl mx-auto">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</section>
+
+<footer class="bg-indigo-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Quartier Hedzanawoé, Lomé, Togo · +228 22 00 33 44</p>
+<p class="text-xs text-indigo-200">© 2025 École Excellence — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 6: IMMO TOGO HABITAT ========== -->
+<div id="demo-realestate" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Inter',sans-serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-[#1a365d] flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:home-city"></span></div>
+<span class="font-bold text-xl text-baobab-text">Togo <span class="text-[#1a365d]">Habitat</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('immo-hero');return false" class="hover:text-[#1a365d] transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('immo-listings');return false" class="hover:text-[#1a365d] transition">Biens</a>
+<a href="#" onclick="scrollDemoTo('immo-about');return false" class="hover:text-[#1a365d] transition">À propos</a>
+<a href="#" onclick="scrollDemoTo('immo-contact');return false" class="hover:text-[#1a365d] transition">Contact</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="immo-hero" class="relative min-h-[70vh] flex items-center overflow-hidden">
+<img src="https://picsum.photos/seed/modern-building-togo/1400/700" alt="Immo Togo Habitat" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-[#1a365d]/80 via-[#1a365d]/50 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 py-20">
+<div class="badge bg-baobab-gold/90 text-black mb-4">🏢 Immobilier Premium</div>
+<h1 class="font-playfair text-4xl md:text-5xl font-bold text-white mb-4">Trouvez Votre<br>Maison Idéale au <span class="text-baobab-gold">Togo</span></h1>
+<p class="text-lg text-white/80 mb-8 max-w-xl">Appartements, villas, terrains — les meilleurs biens immobiliers de Lomé et Kara, avec un service d'exception.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-baobab-gold text-black px-8 py-4 rounded-xl font-bold hover:bg-yellow-500 transition">Voir les biens</button>
+<button class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-[#1a365d] transition">Estimer mon bien</button>
+</div>
+</div>
+</section>
+
+<section id="immo-listings" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Biens <span class="text-[#1a365d]">Disponibles</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/apartment-modern-lome/600/400" alt="Appartement" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="badge bg-blue-100 text-blue-700 mb-2">Appartement</div>
+<h3 class="font-bold text-baobab-text mb-2">Appartement F3 — Tokoin</h3>
+<p class="text-gray-500 text-sm mb-3">3 chambres, 2 SDB, balcon, parking. Quartier calme.</p>
+<div class="text-2xl font-bold text-baobab-gold">35 000 000 <span class="text-sm">FCFA</span></div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/villa-luxury-africa/600/400" alt="Villa" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="badge bg-baobab-gold/20 text-baobab-gold mb-2">Villa</div>
+<h3 class="font-bold text-baobab-text mb-2">Villa 5 Pièces — Agoè</h3>
+<p class="text-gray-500 text-sm mb-3">5 chambres, piscine, jardin 500m², garage double.</p>
+<div class="text-2xl font-bold text-baobab-gold">85 000 000 <span class="text-sm">FCFA</span></div>
+</div>
+</div>
+<div class="bg-gray-50 rounded-2xl overflow-hidden card-hover">
+<img src="https://picsum.photos/seed/land-property-togo/600/400" alt="Terrain" class="w-full h-48 object-cover">
+<div class="p-6">
+<div class="badge bg-green-100 text-green-700 mb-2">Terrain</div>
+<h3 class="font-bold text-baobab-text mb-2">Terrain 800m² — Kégué</h3>
+<p class="text-gray-500 text-sm mb-3">Zone résidentielle, viabilisé, titre foncier disponible.</p>
+<div class="text-2xl font-bold text-baobab-gold">12 000 000 <span class="text-sm">FCFA</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="immo-about" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<img src="https://picsum.photos/seed/african-business-office/600/500" alt="Agence" class="rounded-2xl shadow-lg w-full h-auto object-cover">
+<div>
+<h2 class="font-playfair text-3xl font-bold text-baobab-text mb-6">Pourquoi <span class="text-[#1a365d]">Togo Habitat</span> ?</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#1a365d]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#1a365d] text-2xl" data-icon="mdi:shield-check"></span></div>
+<div><h4 class="font-bold text-baobab-text">Titres fonciers vérifiés</h4><p class="text-gray-600 text-sm">Chaque bien est juridiquement vérifié. Zéro risque.</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#1a365d]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#1a365d] text-2xl" data-icon="mdi:handshake"></span></div>
+<div><h4 class="font-bold text-baobab-text">Accompagnement complet</h4><p class="text-gray-600 text-sm">De la visite à la signature, nous guidons chaque étape.</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-[#1a365d]/10 flex items-center justify-center shrink-0"><span class="iconify text-[#1a365d] text-2xl" data-icon="mdi:bank"></span></div>
+<div><h4 class="font-bold text-baobab-text">Financement facilité</h4><p class="text-gray-600 text-sm">Partenariats bancaires pour faciliter votre accession.</p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="immo-contact" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text mb-8">Contactez <span class="text-[#1a365d]">Togo Habitat</span></h2>
+<div class="grid md:grid-cols-3 gap-6 mb-8">
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-[#1a365d] text-3xl mb-2" data-icon="mdi:map-marker"></span><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600 text-sm">Avenue de l'Indépendance, Lomé</p></div>
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-[#1a365d] text-3xl mb-2" data-icon="mdi:phone"></span><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600 text-sm">+228 22 00 55 66</p></div>
+<div class="bg-white rounded-xl p-6 shadow-sm"><span class="iconify text-[#1a365d] text-3xl mb-2" data-icon="mdi:email"></span><h4 class="font-bold text-baobab-text">Email</h4><p class="text-gray-600 text-sm">contact@togohabitat.tg</p></div>
+</div>
+<div class="bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200 max-w-2xl mx-auto">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</section>
+
+<footer class="bg-[#1a365d] text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Avenue de l'Indépendance, Lomé, Togo · +228 22 00 55 66</p>
+<p class="text-xs text-blue-200">© 2025 Immo Togo Habitat — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 7: SALON ELEGANCE AFRICA ========== -->
+<div id="demo-salon" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Playfair Display',serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-pink-500 flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:content-cut"></span></div>
+<span class="font-playfair font-bold text-xl text-baobab-text">Élégance <span class="text-pink-500">Africa</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('salon-hero');return false" class="hover:text-pink-500 transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('salon-services');return false" class="hover:text-pink-500 transition">Services</a>
+<a href="#" onclick="scrollDemoTo('salon-gallery');return false" class="hover:text-pink-500 transition">Galerie</a>
+<a href="#" onclick="scrollDemoTo('salon-contact');return false" class="hover:text-pink-500 transition">Réserver</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="salon-hero" class="relative min-h-[60vh] flex items-center bg-gradient-to-br from-pink-50 via-white to-pink-100 overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 py-20">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<div class="badge bg-pink-100 text-pink-700 mb-4">💇 Beauté Premium</div>
+<h1 class="font-playfair text-4xl md:text-5xl font-bold text-baobab-text mb-4">La Beauté Africaine<br><span class="text-pink-500">Sublimée</span></h1>
+<p class="text-gray-600 text-lg mb-8">Coiffure, maquillage, soins — un salon d'exception où chaque femme révèle sa beauté naturelle.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-pink-500 text-white px-8 py-4 rounded-xl font-bold hover:bg-pink-600 transition">Réserver maintenant</button>
+<button class="border-2 border-pink-300 text-pink-500 px-8 py-4 rounded-xl font-bold hover:bg-pink-500 hover:text-white transition">Nos services</button>
+</div>
+</div>
+<div class="flex justify-center">
+<img src="https://picsum.photos/seed/beauty-salon-woman-africa/600/500" alt="Salon" class="rounded-2xl shadow-lg w-full max-w-md object-cover">
+</div>
+</div>
+</div>
+</section>
+
+<section id="salon-services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-pink-500">Services</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-pink-50 rounded-2xl p-8 card-hover text-center">
+<div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-pink-500 text-4xl" data-icon="mdi:content-cut"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Coiffure</h3>
+<p class="text-gray-500 text-sm mb-3">Tresses, coupes, extensions, coloring — styles africains & modernes.</p>
+<div class="text-xl font-bold text-pink-500">5 000 - 25 000 FCFA</div>
+</div>
+<div class="bg-pink-50 rounded-2xl p-8 card-hover text-center">
+<div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-pink-500 text-4xl" data-icon="mdi:lipstick"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Maquillage</h3>
+<p class="text-gray-500 text-sm mb-3">Maquillage événementiel, bridal, everyday glow — pro products.</p>
+<div class="text-xl font-bold text-pink-500">3 000 - 15 000 FCFA</div>
+</div>
+<div class="bg-pink-50 rounded-2xl p-8 card-hover text-center">
+<div class="w-16 h-16 rounded-full bg-pink-100 flex items-center justify-center mx-auto mb-4"><span class="iconify text-pink-500 text-4xl" data-icon="mdi:spa"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Soins & Spa</h3>
+<p class="text-gray-500 text-sm mb-3">Soins visage, manucure, pédicure, massage relaxant.</p>
+<div class="text-xl font-bold text-pink-500">8 000 - 30 000 FCFA</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="salon-gallery" class="py-20 bg-pink-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-pink-500">Créations</span></h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<img src="https://picsum.photos/seed/african-hair-style1/400/400" alt="Style" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/african-makeup-look/400/400" alt="Maquillage" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/nail-art-design/400/400" alt="Nails" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+<img src="https://picsum.photos/seed/spa-treatment-woman/400/400" alt="Spa" class="w-full h-48 object-cover rounded-xl hover:scale-105 transition duration-500 cursor-pointer">
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-white">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="font-playfair text-2xl font-bold text-baobab-text text-center mb-8">Ce que nos <span class="text-pink-500">clientes</span> disent</h2>
+<div class="grid md:grid-cols-2 gap-6">
+<div class="bg-pink-50 rounded-2xl p-6">
+<p class="text-gray-600 text-sm mb-3 italic">"Élégance Africa a transformé mon look pour mon mariage. Résultat : magnifique !"</p>
+<div class="text-sm font-bold text-baobab-text">— Afi M., Lomé</div>
+</div>
+<div class="bg-pink-50 rounded-2xl p-6">
+<p class="text-gray-600 text-sm mb-3 italic">"Les tresses sont toujours parfaites. L'ambiance est chaleureuse, le service impeccable."</p>
+<div class="text-sm font-bold text-baobab-text">— Adèle K., Kara</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="salon-contact" class="py-20 bg-pink-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Réserver votre <span class="text-pink-500">session</span></h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="bg-white rounded-2xl p-8">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-6">Formulaire</h3>
+<div class="space-y-4">
+<input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none focus:border-pink-500">
+<input type="tel" placeholder="+228 XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none focus:border-pink-500">
+<select class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none bg-white focus:border-pink-500">
+<option>Coiffure</option><option>Maquillage</option><option>Soins & Spa</option><option>Package complet</option>
+</select>
+<input type="date" class="w-full px-4 py-3 rounded-xl border border-pink-200 outline-none focus:border-pink-500">
+<button class="bg-pink-500 text-white w-full py-4 rounded-xl font-bold hover:bg-pink-600 transition">Réserver</button>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center shrink-0"><span class="iconify text-pink-500 text-2xl" data-icon="mdi:map-marker"></span></div>
+<div><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600">Rue des Beautés, Tokoin, Lomé, Togo</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center shrink-0"><span class="iconify text-pink-500 text-2xl" data-icon="mdi:phone"></span></div>
+<div><h4 class="font-bold text-baobab-text">WhatsApp</h4><p class="text-gray-600">+228 90 00 77 88</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-pink-100 flex items-center justify-center shrink-0"><span class="iconify text-pink-500 text-2xl" data-icon="mdi:clock"></span></div>
+<div><h4 class="font-bold text-baobab-text">Horaires</h4><p class="text-gray-600">Lundi-Samedi 8h-20h</p></div>
+</div>
+<div class="mt-6 bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-pink-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Rue des Beautés, Tokoin, Lomé, Togo · +228 90 00 77 88</p>
+<p class="text-xs text-pink-200">© 2025 Salon Élégance Africa — Démonstration par Baobab Digital</p>
+</div>
+</footer>
+</div>
+
+
+<!-- ========== DEMO 8: CABINET JUSTICE PLUS ========== -->
+<div id="demo-lawyer" class="demo-page" style="display:none;background:#FAFAFA;font-family:'Playfair Display',serif">
+<nav class="demo-nav bg-white/90 border-b border-gray-100 px-6 py-4 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-gray-800 flex items-center justify-center"><span class="iconify text-white text-xl" data-icon="mdi:scale-balance"></span></div>
+<span class="font-playfair font-bold text-xl text-baobab-text">Justice <span class="text-gray-800">Plus</span></span>
+</div>
+<div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600">
+<a href="#" onclick="scrollDemoTo('lawyer-hero');return false" class="hover:text-gray-800 transition">Accueil</a>
+<a href="#" onclick="scrollDemoTo('lawyer-areas');return false" class="hover:text-gray-800 transition">Domaines</a>
+<a href="#" onclick="scrollDemoTo('lawyer-team');return false" class="hover:text-gray-800 transition">Avocats</a>
+<a href="#" onclick="scrollDemoTo('lawyer-contact');return false" class="hover:text-gray-800 transition">Consultation</a>
+</div>
+<button class="demo-back-btn bg-baobab-green text-white" onclick="closeDemo()">
+<span class="iconify" data-icon="mdi:arrow-left"></span> Retour
+</button>
+</nav>
+
+<section id="lawyer-hero" class="relative min-h-[70vh] flex items-center overflow-hidden">
+<img src="https://picsum.photos/seed/law-office-books/1400/700" alt="Cabinet Justice Plus" class="absolute inset-0 w-full h-full object-cover">
+<div class="absolute inset-0 bg-gradient-to-r from-gray-900/85 via-gray-800/60 to-transparent"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10 py-20">
+<div class="badge bg-baobab-gold/90 text-black mb-4">⚖ Droit & Prestige</div>
+<h1 class="font-playfair text-4xl md:text-5xl font-bold text-white mb-4">La Justice au Service<br>de Votre <span class="text-baobab-gold">Protection</span></h1>
+<p class="text-lg text-white/80 mb-8 max-w-xl">Cabinet d'avocats de référence au Togo. Expertise, rigueur, résultats — votre defense est notre mission.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-baobab-gold text-black px-8 py-4 rounded-xl font-bold hover:bg-yellow-500 transition">Prendre consultation</button>
+<button class="border-2 border-white/50 text-white px-8 py-4 rounded-xl font-bold hover:bg-white hover:text-gray-900 transition">Nos domaines</button>
+</div>
+</div>
+</section>
+
+<section id="lawyer-areas" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Domaines <span class="text-gray-800">d'Expertise</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-baobab-gold">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-4"><span class="iconify text-baobab-gold text-3xl" data-icon="mdi:briefcase"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit des Affaires</h3>
+<p class="text-gray-500 text-sm">Création d'entreprises, contrats commerciaux, litiges business.</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-gray-800/10 flex items-center justify-center mb-4"><span class="iconify text-gray-800 text-3xl" data-icon="mdi:home-outline"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit Immobilier</h3>
+<p class="text-gray-500 text-sm">Titres fonciers, baux, transactions, conflits de propriété.</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-baobab-gold">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-4"><span class="iconify text-baobab-gold text-3xl" data-icon="mdi:account-group"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit de la Famille</h3>
+<p class="text-gray-500 text-sm">Mariage, divorce, succession, garde d'enfants.</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-gray-800/10 flex items-center justify-center mb-4"><span class="iconify text-gray-800 text-3xl" data-icon="mdi:gavel"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit Pénal</h3>
+<p class="text-gray-500 text-sm">Defense pénale, representation au tribunal, droits des detainees.</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-baobab-gold">
+<div class="w-14 h-14 rounded-xl bg-baobab-gold/10 flex items-center justify-center mb-4"><span class="iconify text-baobab-gold text-3xl" data-icon="mdi:worker"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit du Travail</h3>
+<p class="text-gray-500 text-sm">Contrats employés, licenciement, conflicts sociaux.</p>
+</div>
+<div class="bg-gray-50 rounded-2xl p-8 card-hover border-l-4 border-gray-800">
+<div class="w-14 h-14 rounded-xl bg-gray-800/10 flex items-center justify-center mb-4"><span class="iconify text-gray-800 text-3xl" data-icon="mdi:earth"></span></div>
+<h3 class="font-playfair font-bold text-baobab-text mb-2">Droit International</h3>
+<p class="text-gray-500 text-sm">Investissements étrangers, OHADA, droit comparé.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="lawyer-team" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Nos <span class="text-gray-800">Avocats</span></h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white rounded-2xl p-8 text-center card-hover">
+<img src="https://picsum.photos/seed/african-lawyer-man/200/200" alt="Avocat" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-playfair font-bold text-baobab-text">Barrister Kofi A.</h4>
+<p class="text-gray-500 text-sm">Droit des Affaires & OHADA</p>
+<div class="text-baobab-gold text-sm mt-2">15 ans d'expérience</div>
+</div>
+<div class="bg-white rounded-2xl p-8 text-center card-hover">
+<img src="https://picsum.photos/seed/african-female-lawyer/200/200" alt="Avocate" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-playfair font-bold text-baobab-text">Barrister Afi D.</h4>
+<p class="text-gray-500 text-sm">Droit de la Famille & Pénal</p>
+<div class="text-baobab-gold text-sm mt-2">10 ans d'expérience</div>
+</div>
+<div class="bg-white rounded-2xl p-8 text-center card-hover">
+<img src="https://picsum.photos/seed/african-legal-expert/200/200" alt="Avocat" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+<h4 class="font-playfair font-bold text-baobab-text">Barrister Yao K.</h4>
+<p class="text-gray-500 text-sm">Droit Immobilier & International</p>
+<div class="text-baobab-gold text-sm mt-2">12 ans d'expérience</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-16 bg-white">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="font-playfair text-2xl font-bold text-baobab-text text-center mb-8">Questions <span class="text-gray-800">Fréquentes</span></h2>
+<div class="space-y-4">
+<div class="bg-gray-50 rounded-xl p-4 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex justify-between items-center font-semibold text-baobab-text"><span>Combien coûte une consultation ?</span><span class="iconify text-xl text-gray-600 transition-transform" data-icon="mdi:chevron-down"></span></div>
+<div class="faq-answer text-gray-600 text-sm">Première consultation : 15 000 FCFA. Consultations suivantes selon le domaine. Nous proposons aussi des packages pour les entreprises.</div>
+</div>
+<div class="bg-gray-50 rounded-xl p-4 cursor-pointer" onclick="toggleFaq(this)">
+<div class="flex justify-between items-center font-semibold text-baobab-text"><span>Proposez-vous l'aide juridictionnelle ?</span><span class="iconify text-xl text-gray-600 transition-transform" data-icon="mdi:chevron-down"></span></div>
+<div class="faq-answer text-gray-600 text-sm">Oui, dans certains cas. Contactez-nous pour vérifier votre eligibility.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="lawyer-contact" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="font-playfair text-3xl font-bold text-baobab-text text-center mb-12">Prendre <span class="text-gray-800">Consultation</span></h2>
+<div class="grid md:grid-cols-2 gap-12">
+<div class="bg-white rounded-2xl p-8">
+<h3 class="font-playfair text-xl font-bold text-baobab-text mb-6">Formulaire</h3>
+<div class="space-y-4">
+<input type="text" placeholder="Votre nom" class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-gray-800">
+<input type="tel" placeholder="+228 XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-gray-800">
+<select class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none bg-white focus:border-gray-800">
+<option>Droit des Affaires</option><option>Droit Immobilier</option><option>Droit de la Famille</option><option>Droit Pénal</option><option>Droit du Travail</option><option>Droit International</option>
+</select>
+<textarea rows="3" placeholder="Décrivez brièvement votre situation..." class="w-full px-4 py-3 rounded-xl border border-gray-200 outline-none focus:border-gray-800 resize-none"></textarea>
+<button class="bg-gray-800 text-white w-full py-4 rounded-xl font-bold hover:bg-gray-900 transition">Demander consultation</button>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-gray-800/10 flex items-center justify-center shrink-0"><span class="iconify text-gray-800 text-2xl" data-icon="mdi:map-marker"></span></div>
+<div><h4 class="font-bold text-baobab-text">Adresse</h4><p class="text-gray-600">Boulevard du 13 Janvier, Lomé, Togo</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-gray-800/10 flex items-center justify-center shrink-0"><span class="iconify text-gray-800 text-2xl" data-icon="mdi:phone"></span></div>
+<div><h4 class="font-bold text-baobab-text">Téléphone</h4><p class="text-gray-600">+228 22 00 99 00</p></div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-12 h-12 rounded-xl bg-gray-800/10 flex items-center justify-center shrink-0"><span class="iconify text-gray-800 text-2xl" data-icon="mdi:email"></span></div>
+<div><h4 class="font-bold text-baobab-text">Email</h4><p class="text-gray-600">contact@justiceplus.tg</p></div>
+</div>
+<div class="mt-6 bg-white rounded-xl h-48 flex items-center justify-center text-gray-400 text-sm border border-gray-200">
+<span class="iconify text-3xl mr-2" data-icon="mdi:map"></span> Carte Google Maps — Démonstration
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-gray-900 text-white py-12">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<p class="text-sm mb-2">Boulevard du 13 Janvier, Lomé, Togo · +228 22 00 99
